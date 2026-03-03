@@ -1,9 +1,22 @@
 public class OopsBannerApp {
+
     public static void main(String[] args) {
-        System.out.println(String.join(" ", " OOOO ", " OOOO ", "PPPP  ", " SSSS "));
-        System.out.println(String.join(" ", "O    O", "O    O", "P   P ", "S     "));
-        System.out.println(String.join(" ", "O    O", "O    O", "PPPP  ", " SSSS "));
-        System.out.println(String.join(" ", "O    O", "O    O", "P     ", "    S "));
-        System.out.println(String.join(" ", " OOOO ", " OOOO ", "P     ", "SSSS  "));
+
+        // Banner stored in String Array
+        String[] banner = {
+            "************************************",
+            "*                                  *",
+            "*        WELCOME TO UC4 APP        *",
+            "*                                  *",
+            "************************************"
+        };
+
+        // Printing banner using Enhanced For Loop
+        for (String line : banner) {
+            System.out.println(line);
+        }
+
+       
+        System.out.println("Banner displayed successfully using Array and Loop!");
     }
 }
