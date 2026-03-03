@@ -2,21 +2,23 @@ public class OopsBannerApp {
 
     public static void main(String[] args) {
 
-        // Banner stored in String Array
+        // Array Declaration + Initialization in Single Statement
         String[] banner = {
-            "************************************",
-            "*                                  *",
-            "*        WELCOME TO UC4 APP        *",
-            "*                                  *",
-            "************************************"
+            String.join("", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*"),
+            String.join("", "*", "                                   ", "*"),
+            String.join("", "*", "         OOPS BANNER APP UC5       ", "*"),
+            String.join("", "*", "                                   ", "*"),
+            String.join("", "*", "     ARRAY INITIALISATION DEMO     ", "*"),
+            String.join("", "*", "                                   ", "*"),
+            String.join("", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*")
         };
 
-        // Printing banner using Enhanced For Loop
+        // Enhanced For Loop to Print Banner
         for (String line : banner) {
             System.out.println(line);
         }
 
-       
-        System.out.println("Banner displayed successfully using Array and Loop!");
+        System.out.println();
+        System.out.println("UC5 executed successfully using Array Initialization + String.join()");
     }
 }
