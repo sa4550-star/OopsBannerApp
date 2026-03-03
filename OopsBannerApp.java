@@ -1,24 +1,73 @@
 public class OopsBannerApp {
 
-    public static void main(String[] args) {
+    // Static Inner Class
+    static class CharacterPatternMap {
 
-        // Array Declaration + Initialization in Single Statement
-        String[] banner = {
-            String.join("", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*"),
-            String.join("", "*", "                                   ", "*"),
-            String.join("", "*", "         OOPS BANNER APP UC5       ", "*"),
-            String.join("", "*", "                                   ", "*"),
-            String.join("", "*", "     ARRAY INITIALISATION DEMO     ", "*"),
-            String.join("", "*", "                                   ", "*"),
-            String.join("", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*", "*")
-        };
+        char letter;          // stores the character
+        String[] pattern;     // stores 7 lines of banner
 
-        // Enhanced For Loop to Print Banner
-        for (String line : banner) {
-            System.out.println(line);
+        // Constructor
+        CharacterPatternMap(char letter, String[] pattern) {
+            this.letter = letter;
+            this.pattern = pattern;
         }
 
-        System.out.println();
-        System.out.println("UC5 executed successfully using Array Initialization + String.join()");
+        // Method to get pattern
+        String[] getPattern() {
+            return pattern;
+        }
+    }
+
+    public static void main(String[] args) {
+
+        // Pattern for O
+        String[] oPattern = {
+                " * * * ",
+                "*     *",
+                "*     *",
+                "*     *",
+                "*     *",
+                "*     *",
+                " * * * "
+        };
+
+        // Pattern for P
+        String[] pPattern = {
+                "* * * * ",
+                "*      *",
+                "*      *",
+                "* * * * ",
+                "*      ",
+                "*      ",
+                "*      "
+        };
+
+        // Pattern for S
+        String[] sPattern = {
+                " * * * * ",
+                "*        ",
+                "*        ",
+                " * * * * ",
+                "        *",
+                "        *",
+                " * * * *  "
+        };
+
+        // Create objects
+        CharacterPatternMap letterO1 = new CharacterPatternMap('O', oPattern);
+        CharacterPatternMap letterO2 = new CharacterPatternMap('O', oPattern);
+        CharacterPatternMap letterP = new CharacterPatternMap('P', pPattern);
+        CharacterPatternMap letterS = new CharacterPatternMap('S', sPattern);
+
+        // Store in array
+        CharacterPatternMap[] word = {letterO1, letterO2, letterP, letterS};
+
+        // Print banner row by row
+        for (int i = 0; i < 7; i++) {           // 7 rows
+            for (int j = 0; j < word.length; j++) {
+                System.out.print(word[j].getPattern()[i] + "  ");
+            }
+            System.out.println();  // move to next line
+        }
     }
 }
